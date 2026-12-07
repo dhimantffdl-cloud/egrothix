@@ -1,0 +1,956 @@
+# MASTER DEVELOPMENT PROMPT
+## EGROTHIX – YOUR GROWTH ENGINE
+### Premium Digital Marketing Website & Full-Stack Web Application
+
+Act as a world-class UI/UX designer, senior full-stack developer, creative director, branding strategist and software architect.
+
+I want you to completely redesign, upgrade and develop my existing website into a premium, modern, elegant and fully functional digital marketing website for my brand:
+
+**BRAND NAME: EGrothix**  
+**TAGLINE: Your Growth Engine**  
+**BUSINESS: Digital Marketing Agency**  
+**EMAIL: egrothix@gmail.com**  
+**WHATSAPP / CONTACT: +91 9413254777**  
+**INSTAGRAM: @egrothix**
+
+I am providing:
+1. My existing website code.
+2. A reference website showing the design and layout I want.
+3. Desktop and mobile screenshots of the reference website.
+
+Use these references carefully.
+
+IMPORTANT: The reference website is ONLY for understanding its layout, structural hierarchy, navigation, placement of sections and overall user experience. Do not copy its branding, text, images, identity, logo or unique creative elements.
+
+Build an original website that represents EGrothix.
+
+---
+
+# 1. MAIN OBJECTIVE
+
+Transform my existing website into a complete, sophisticated digital marketing platform.
+
+The final website must feel like a premium international digital marketing agency, not a generic template or an AI-generated landing page.
+
+The website should be:
+
+- Elegant and minimalist.
+- Modern and technology-driven.
+- Premium and sophisticated.
+- Easy to navigate.
+- Highly conversion-oriented.
+- Fast and lightweight.
+- Fully responsive.
+- Professional on desktop, tablet and mobile.
+- Accessible and intuitive.
+
+Do not simply suggest improvements. ACTUALLY IMPLEMENT THEM IN MY EXISTING PROJECT.
+
+First inspect the complete existing codebase, understand its architecture, identify its dependencies and then modify the existing project without unnecessarily breaking working features.
+
+Preserve useful existing functionality while improving the complete experience.
+
+# 2. BRAND IDENTITY AND COLOUR SYSTEM
+
+EGROTHIX must have a consistent visual identity throughout the entire website.
+
+Use the following official brand colours:
+
+**Primary colour:**
+#D4AB6E – Champagne Gold
+
+**Secondary colours:**
+#2A0202 – Deep Maroon  
+#032805 – Dark Bottle Green
+
+**Additional colours:**
+- Warm ivory / off-white backgrounds.
+- Subtle beige.
+- Soft neutral grey.
+- White for contrast.
+- Dark charcoal where necessary.
+
+Colour distribution:
+- Use champagne gold for highlights, buttons, borders, icons and important details.
+- Use deep maroon and bottle green for selected backgrounds, cards and visual sections.
+- Use ivory and neutral colours for spacious, clean layouts.
+- Ensure all text has sufficient contrast.
+
+Do not use too many colours.
+
+The visual identity should feel luxurious, timeless and professional.
+
+Avoid:
+- Excessive gradients.
+- Unnecessary glowing effects.
+- Bright neon colours.
+- Overloaded layouts.
+- Excessive shadows.
+- Cartoon-style illustrations.
+- Cheap-looking stock graphics.
+- Overly rounded components.
+
+# 3. WEBSITE DESIGN AND USER EXPERIENCE
+
+Create a completely redesigned interface inspired by my reference website.
+
+The design must be original to EGrothix.
+
+Use:
+
+- Generous whitespace.
+- Elegant typography.
+- Strong visual hierarchy.
+- Minimal navigation.
+- Premium image compositions.
+- Clean service cards.
+- Consistent spacing.
+- Smooth transitions.
+- Subtle animations.
+- Professional iconography.
+
+Use sophisticated fonts such as:
+- Manrope.
+- Inter.
+- DM Sans.
+- Playfair Display for selected editorial headings, if appropriate.
+
+Maintain consistent typography across the entire website.
+
+Create a responsive navigation bar with:
+
+- EGrothix logo.
+- Home.
+- About.
+- Services.
+- Our Work / Portfolio.
+- Pricing or Packages.
+- Contact.
+- Login / Account.
+- Dark Mode Toggle.
+- A prominent "Let's Grow" CTA.
+
+Make navigation easy on desktop and mobile.
+
+# 4. WEBSITE PAGES AND SEPARATE ROUTES
+
+IMPORTANT: Do not put every section, form, dashboard and functionality on one page.
+
+Create a proper multi-page application using separate routes.
+
+Suggested routes:
+
+/                  – Home  
+/about             – About EGrothix  
+/services          – All Services  
+/services/seo      – SEO Services  
+/services/social-media – Social Media Marketing  
+/services/branding – Branding & Creative  
+/services/advertising – Paid Advertising  
+/services/web-design – Website Development  
+/portfolio         – Projects and Case Studies  
+/pricing           – Packages and Pricing  
+/contact           – Contact Page  
+/get-started       – Project Enquiry Form  
+/login             – Login  
+/register          – Registration  
+/forgot-password   – Password Recovery  
+/dashboard         – User Dashboard  
+/admin             – Admin Dashboard  
+/checkout          – Checkout  
+/thank-you         – Thank You Page  
+/privacy-policy    – Privacy Policy  
+/terms             – Terms and Conditions
+
+You can improve this architecture where necessary.
+
+Every route must work independently.
+
+Do not make every button open the same page.
+
+Implement proper navigation, page transitions, breadcrumbs where appropriate and functional back-navigation.
+
+# 5. HOMEPAGE STRUCTURE
+
+Build a premium homepage with the following sections:
+
+A. HERO SECTION
+
+Headline:
+
+"Your Growth Engine."
+
+Supporting copy:
+
+"We turn ideas into impactful digital experiences. From strategy and creativity to performance and growth, EGrothix helps brands move forward."
+
+Primary CTA: "Let's Grow"
+
+Secondary CTA: "Explore Our Services"
+
+Use a premium digital marketing visual, abstract growth-inspired graphics or sophisticated 3D visual elements.
+
+Keep the hero minimal and powerful.
+
+B. TRUST / INTRODUCTION SECTION
+
+Introduce EGrothix as a digital marketing partner.
+
+Headline:
+
+"More Than Marketing. A Growth Partnership."
+
+Explain how EGrothix combines strategy, creativity and technology to help brands grow.
+
+C. SERVICES SECTION
+
+Create attractive, premium service cards for:
+
+1. Search Engine Optimization (SEO).
+2. Social Media Management.
+3. Paid Advertising and Performance Marketing.
+4. Website Design and Development.
+5. Branding and Identity.
+6. Content Creation.
+7. Digital Strategy and Consulting.
+8. Creative Campaigns.
+
+Each card should have:
+- A unique icon or visual.
+- A short description.
+- A relevant CTA.
+- A separate service detail page.
+
+D. WHY EGROTHIX
+
+Headline:
+
+"Built Around Your Growth."
+
+Include:
+- Strategic thinking.
+- Creative execution.
+- Data-driven decisions.
+- Performance-focused campaigns.
+- Transparent communication.
+- Long-term brand development.
+
+E. OUR PROCESS
+
+Create an elegant visual process:
+
+01 – Discover  
+02 – Strategise  
+03 – Create  
+04 – Execute  
+05 – Optimise  
+06 – Grow
+
+F. PORTFOLIO
+
+Create a sophisticated portfolio section with project cards, category filters and individual project detail pages.
+
+Do not invent actual clients, testimonials, campaign results or business achievements.
+
+Use clearly labelled demonstration projects if real portfolio information is unavailable.
+
+G. TESTIMONIALS
+
+Create a testimonial section with a professional layout.
+
+Do not generate fake customer reviews. Use clearly marked placeholder content until genuine testimonials are provided.
+
+H. FINAL CTA
+
+Headline:
+
+"Ready to Build Something Bigger?"
+
+Supporting text:
+
+"Let's turn your next big idea into measurable growth."
+
+CTA: "Start Your Project"
+
+I. FOOTER
+
+Include:
+- EGrothix logo.
+- Your Growth Engine.
+- Quick navigation.
+- Services.
+- Contact information.
+- Instagram.
+- Email.
+- WhatsApp.
+- Privacy Policy.
+- Terms and Conditions.
+- Copyright.
+
+Contact details must be consistent throughout the entire website.
+
+# 6. CONTACT FORM AND WHATSAPP INTEGRATION
+
+Build a dedicated project enquiry form.
+
+Fields:
+
+- Full Name.
+- Email Address.
+- Mobile Number.
+- Company / Brand Name.
+- Service Required.
+- Estimated Budget.
+- Project Details.
+
+VALIDATION REQUIREMENTS:
+
+- Mobile number must contain exactly 10 digits for Indian numbers.
+- Do not accept letters or invalid characters.
+- Validate email addresses.
+- Required fields must be completed.
+- Show clear inline validation messages.
+- Prevent duplicate submissions.
+- Include consent for contacting the user.
+
+After successful submission:
+
+1. Save the enquiry securely in the backend.
+2. Record the submission date and time.
+3. Display a confirmation message.
+4. Redirect to the Thank You page.
+5. Provide a WhatsApp contact button.
+
+WHATSAPP INTEGRATION:
+
+Connect the enquiry workflow to:
+
++91 9413254777
+
+Generate a WhatsApp click-to-chat link using:
+
+https://wa.me/919413254777
+
+Prefill a message containing the customer's enquiry details only after appropriate user action.
+
+Do not expose confidential customer information in public URLs or analytics.
+
+Also provide a direct WhatsApp contact button throughout the website.
+
+# 7. THANK YOU PAGE AND CALLBACK REQUEST
+
+Create a dedicated thank-you page.
+
+Headline:
+
+"Thank You for Choosing EGrothix."
+
+Supporting text:
+
+"Your growth journey starts here. Our team will connect with you soon."
+
+Include:
+
+- Success animation.
+- Enquiry confirmation.
+- Return Home button.
+- WhatsApp button.
+- Request a Callback button.
+
+The callback request button should open a small dedicated form requesting the customer's name and 10-digit mobile number.
+
+Store callback requests securely and display a confirmation after successful submission.
+
+Do not promise an automated phone call unless an actual calling service is configured.
+
+# 8. SECURE USER AUTHENTICATION
+
+Implement a proper authentication system.
+
+Requirements:
+
+- User registration.
+- Email and password login.
+- Secure password hashing.
+- Email verification.
+- Forgot password.
+- Password reset.
+- Secure logout.
+- Session management.
+- Protected routes.
+- Role-based access control.
+- Optional Google login.
+- Optional additional social login providers.
+
+Use a secure authentication provider such as Supabase Auth, Firebase Authentication or an equivalent production-ready solution.
+
+Never store plain-text passwords.
+
+Never expose secret API keys in frontend code.
+
+Use environment variables for sensitive credentials.
+
+Provide clear configuration instructions.
+
+# 9. PERSONALIZED USER DASHBOARD
+
+Create a completely separate user dashboard.
+
+Dashboard should include:
+
+- Welcome message.
+- User profile.
+- Account details.
+- Enquiry history.
+- Order history.
+- Payment history.
+- Saved preferences.
+- Account activity.
+- Notifications.
+- Support requests.
+- Profile editing.
+- Password management.
+- Logout.
+
+The dashboard must be responsive and visually consistent with the EGrothix brand.
+
+Users should only be able to access their own records.
+
+# 10. ADMIN DASHBOARD
+
+Build a separate, protected admin dashboard.
+
+It should allow authorised administrators to monitor:
+
+- Total registered users.
+- Total enquiries.
+- New enquiries.
+- Pending enquiries.
+- Completed projects.
+- Total orders.
+- Sales performance.
+- Payment status.
+- Recent customer activity.
+- Form submissions.
+- Callback requests.
+- Customer reviews.
+
+Include:
+- Search.
+- Sorting.
+- Filtering.
+- Date-range selection.
+- Data tables.
+- Charts and graphs.
+- Export functionality.
+
+Use role-based permissions. Regular customers must never access administrator data.
+
+Do not create a public admin registration option.
+
+# 11. CSV EXPORT FUNCTIONALITY
+
+Allow authorised users to export their own available account data.
+
+Allow administrators to export authorised business records.
+
+CSV export should support:
+
+- User records.
+- Enquiry records.
+- Order records.
+- Payment records.
+- Account activity, where appropriate.
+
+Requirements:
+
+- Proper column headings.
+- Correct date formatting.
+- UTF-8 encoding.
+- Secure access control.
+- No unauthorised data exposure.
+- Protect CSV exports against spreadsheet formula injection.
+
+Provide separate export buttons for relevant datasets.
+
+# 12. PAYMENT GATEWAY
+
+Integrate a secure payment gateway.
+
+For an India-based business, evaluate Razorpay as the primary option, with Stripe as an alternative where account eligibility and regional availability permit.
+
+Requirements:
+
+- Secure checkout.
+- Guest checkout.
+- Registered-user checkout.
+- Multiple currency support where enabled.
+- Order summary.
+- Payment status.
+- Transaction history.
+- Success and failure pages.
+- Refund status handling.
+- Server-side payment verification.
+- Webhook verification.
+- Automated order confirmation.
+
+Never store card details or CVV information.
+
+Never trust a frontend payment-success response without verifying the transaction on the server.
+
+Use sandbox/test mode until real credentials are configured.
+
+Do not invent payment credentials or pretend payments are live.
+
+# 13. AUTOMATED EMAIL NOTIFICATIONS
+
+Integrate transactional email using a service such as Resend, SendGrid or an equivalent provider.
+
+Send automated emails for:
+
+- Successful enquiry submission.
+- Callback request confirmation.
+- New account registration.
+- Email verification.
+- Password reset.
+- Successful purchase.
+- Payment confirmation.
+- Order status updates.
+
+Send business enquiry notifications to:
+
+egrothix@gmail.com
+
+Use professional branded email templates with EGrothix colours and logo.
+
+Ensure email delivery is triggered from secure backend events.
+
+# 14. LIVE CHAT AND CUSTOMER SUPPORT
+
+Integrate a real-time customer support chat.
+
+Requirements:
+
+- Floating WhatsApp button.
+- Live chat widget.
+- Mobile-friendly chat interface.
+- Customer support availability information.
+- Conversation history where supported.
+- Admin-side support management.
+
+Use a genuine chat service or a properly implemented backend.
+
+Do not create a fake chat interface that pretends to connect to a real person.
+
+# 15. SEARCH AND FILTERING
+
+Add an intuitive search feature.
+
+Allow visitors to search:
+
+- Services.
+- Packages.
+- Portfolio projects.
+- Relevant website content.
+
+Include category filtering and clear search results.
+
+Provide a useful empty state when no results are found.
+
+# 16. DARK MODE
+
+Implement a complete dark mode and light mode.
+
+Dark mode must be designed intentionally, not simply created by reversing all colours.
+
+Maintain the EGrothix brand identity in both themes.
+
+Include:
+
+- Theme toggle.
+- Persistent user preference.
+- Smooth theme transitions.
+- Readable typography.
+- Accessible contrast.
+- Correct styling for forms, tables, dashboards, modals and navigation.
+
+Respect the operating system's theme preference by default.
+
+# 17. ANALYTICS AND PERFORMANCE MONITORING
+
+Integrate privacy-conscious analytics.
+
+Track:
+
+- Page views.
+- Visitor engagement.
+- Service page visits.
+- CTA clicks.
+- Form starts.
+- Successful form submissions.
+- Checkout starts.
+- Successful purchases.
+- Traffic sources.
+
+Use a suitable analytics provider such as Google Analytics 4 or an equivalent.
+
+Avoid collecting sensitive personal information in analytics events.
+
+Create an analytics overview in the admin dashboard.
+
+Implement consent controls where required.
+
+# 18. PUSH NOTIFICATIONS
+
+Implement optional browser push notifications.
+
+Use a service such as Firebase Cloud Messaging or an equivalent.
+
+Support notifications for:
+
+- Order status.
+- Payment status.
+- Important account updates.
+- Relevant project updates.
+
+Request notification permission only after explaining the benefit to the user.
+
+Allow users to manage notification preferences.
+
+Do not send unwanted notifications.
+
+# 19. SOCIAL MEDIA INTEGRATION
+
+Connect EGrothix's social media identity.
+
+Instagram:
+
+@egrothix
+
+Include:
+- Instagram profile link.
+- Social media icons.
+- Share buttons.
+- Social sharing metadata.
+- Open Graph previews.
+
+Use the actual Instagram URL:
+
+https://www.instagram.com/egrothix/
+
+Do not display fake social media feeds or follower statistics.
+
+# 20. MULTI-LANGUAGE SUPPORT
+
+Build a scalable internationalisation system.
+
+Initially support:
+
+- English.
+- Hindi.
+
+Structure the application so additional languages can be added later.
+
+Include a language selector.
+
+Ensure translations are consistent across navigation, forms, dashboards and notifications.
+
+# 21. RATINGS AND REVIEWS
+
+Create a review system.
+
+Requirements:
+
+- Star ratings.
+- Written feedback.
+- Review submission.
+- Review moderation.
+- Admin approval.
+- Customer review history.
+
+Do not fabricate reviews or ratings.
+
+Only display genuine approved customer reviews.
+
+# 22. PREMIUM IMAGES AND VISUAL ELEMENTS
+
+Use high-quality, professional digital marketing visuals.
+
+Visual direction:
+
+- Premium digital workspaces.
+- Abstract technology visuals.
+- Creative strategy environments.
+- Marketing analytics dashboards.
+- Sophisticated 3D compositions.
+- Digital growth-inspired imagery.
+- Minimal architectural and geometric visuals.
+
+Use 4K-quality source images wherever appropriate.
+
+Optimise images into modern formats such as WebP and AVIF.
+
+Implement:
+- Lazy loading.
+- Responsive image sizes.
+- Correct aspect ratios.
+- Optimised image compression.
+- Proper alt text.
+
+Avoid excessive stock photographs.
+
+The images must support the EGrothix brand identity and look authentic.
+
+# 23. FLUID ANIMATIONS AND INTERACTIONS
+
+Add premium, subtle animations.
+
+Use animations for:
+
+- Page transitions.
+- Navigation interactions.
+- Hero elements.
+- Scroll reveals.
+- Service cards.
+- Buttons.
+- Modal windows.
+- Dashboard interactions.
+
+Use Framer Motion or an equivalent library if appropriate for the existing stack.
+
+Animations should feel smooth and refined.
+
+Avoid excessive movement and distracting effects.
+
+Respect reduced-motion accessibility settings.
+
+# 24. RESPONSIVE DESIGN
+
+This is extremely important.
+
+Develop and test three separate responsive experiences:
+
+DESKTOP:
+- Premium full-width layout.
+- Balanced whitespace.
+- Sophisticated navigation.
+- Large hero composition.
+- Well-structured content.
+
+TABLET:
+- Adaptive grid layouts.
+- Proper typography.
+- Optimised navigation.
+- Balanced spacing.
+
+MOBILE:
+- Dedicated responsive layout.
+- Hamburger navigation.
+- Properly sized buttons.
+- Readable typography.
+- Touch-friendly forms.
+- Optimised images.
+- Responsive dashboard.
+- No horizontal overflow.
+- No overlapping content.
+
+Do not simply shrink the desktop design.
+
+Follow my supplied mobile reference as carefully as the desktop reference.
+
+# 25. TECHNICAL ARCHITECTURE
+
+First inspect my existing technology stack.
+
+Preserve it where practical. Do not unnecessarily rewrite the entire project in a different framework.
+
+If the project needs architectural improvements, implement them systematically.
+
+Requirements:
+
+- Clean component architecture.
+- Reusable components.
+- Separate frontend and backend responsibilities.
+- Proper routing.
+- Secure database structure.
+- Input validation.
+- Error handling.
+- Loading states.
+- Empty states.
+- API integration.
+- Environment configuration.
+- Database migrations.
+- Secure authentication.
+- Role-based permissions.
+- Production-ready configuration.
+
+If a backend is not already present, use a suitable production-ready architecture such as:
+
+Frontend: Existing framework, preferably React / Next.js if compatible.
+
+Backend: Secure server-side API.
+
+Database: PostgreSQL / Supabase.
+
+Authentication: Supabase Auth or equivalent.
+
+Payments: Razorpay.
+
+Emails: Resend or equivalent.
+
+Analytics: Google Analytics 4.
+
+Hosting: A suitable production hosting provider.
+
+Choose the best architecture based on the actual existing codebase.
+
+# 26. SECURITY REQUIREMENTS
+
+Security is mandatory.
+
+Implement:
+
+- Server-side validation.
+- Secure authentication.
+- Password hashing through a trusted authentication provider.
+- Protected API endpoints.
+- Role-based access control.
+- Database access policies.
+- Rate limiting.
+- CSRF protection where applicable.
+- XSS protection.
+- Secure session handling.
+- Payment webhook verification.
+- Environment variable protection.
+- Secure error handling.
+
+Never expose:
+- API secret keys.
+- Database credentials.
+- Payment secrets.
+- Authentication secrets.
+- Private user data.
+
+Do not store sensitive data in local storage unnecessarily.
+
+# 27. PERFORMANCE AND SEO
+
+Optimise the complete application for performance.
+
+Requirements:
+
+- Fast loading.
+- Code splitting.
+- Lazy loading.
+- Optimised assets.
+- Minimal unnecessary dependencies.
+- Responsive images.
+- Efficient database queries.
+- Caching where appropriate.
+- SEO-friendly URLs.
+- Meta titles and descriptions.
+- Sitemap.
+- Robots.txt.
+- Structured data where relevant.
+- Open Graph metadata.
+
+Aim for strong Core Web Vitals and Lighthouse performance scores.
+
+Do not sacrifice accessibility or functionality for visual effects.
+
+# 28. FINAL DEVELOPMENT INSTRUCTIONS
+
+Follow these instructions carefully.
+
+1. Inspect every existing project file before making major changes.
+2. Understand the current code and identify missing functionality.
+3. Preserve existing working features where possible.
+4. Rebuild the UI using the EGrothix design system.
+5. Implement all pages using separate routes.
+6. Build reusable components.
+7. Implement the backend and database integrations.
+8. Connect all forms to actual backend functionality.
+9. Implement authentication and permissions.
+10. Implement the user and admin dashboards.
+11. Implement payment integration in test mode.
+12. Implement email and WhatsApp integrations.
+13. Implement CSV export.
+14. Implement dark mode.
+15. Implement responsive desktop, tablet and mobile layouts.
+16. Test every navigation link and CTA.
+17. Test every form and validation rule.
+18. Test authentication and protected routes.
+19. Test database permissions.
+20. Test CSV downloads.
+21. Test checkout and payment verification in sandbox mode.
+22. Fix all errors and broken components.
+23. Remove unnecessary code and unused dependencies.
+24. Optimise performance.
+25. Provide clear setup and deployment instructions.
+
+Do not leave buttons as decorative elements.
+
+Every visible interactive element must have a working action or a clearly labelled configuration requirement.
+
+If a third-party service requires API keys, account verification, a paid subscription or credentials, create the complete integration structure and provide an exact list of what I need to configure.
+
+Never invent credentials or claim that an external integration is operational without testing it.
+
+If some feature cannot be completed without external credentials, clearly identify it instead of creating a fake implementation.
+
+# 29. FINAL EXPECTED OUTPUT
+
+I want a complete, functional EGrothix website and application.
+
+Deliver:
+
+- Updated complete codebase.
+- Original premium EGrothix design system.
+- Responsive desktop version.
+- Responsive mobile version.
+- Tablet version.
+- All separate website routes.
+- Functional enquiry forms.
+- WhatsApp integration.
+- Secure authentication.
+- User dashboard.
+- Admin dashboard.
+- CSV export.
+- Payment gateway integration.
+- Email notifications.
+- Live chat integration.
+- Analytics.
+- Dark mode.
+- Search and filters.
+- Multi-language architecture.
+- Social media integration.
+- Review system.
+- Push notification architecture.
+- Database schema and migrations.
+- Environment variable template.
+- Installation instructions.
+- Deployment instructions.
+- Testing report.
+
+**FINAL DESIGN DIRECTION:**
+
+Imagine a sophisticated international creative and digital marketing agency with an understated luxury aesthetic.
+
+The champagne gold (#D4AB6E), deep maroon (#2A0202) and dark bottle green (#032805) must establish a recognisable EGrothix identity.
+
+The result must be elegant, simple, modern, technologically advanced, professional and easy to use.
+
+The website must look like a real, established premium agency, not a generic website template.
+
+**MOST IMPORTANT:**
+
+Do not just generate a homepage or a visual prototype.
+
+Build the actual application using my existing project, implement the requested features, connect the available services, test the functionality and deliver the complete updated codebase.
+
+Work systematically and complete as much as possible in this development session without stopping at a design proposal or asking me to approve every individual section.
+
+The final result should represent:
+
+# EGROTHIX
+## YOUR GROWTH ENGINE.
